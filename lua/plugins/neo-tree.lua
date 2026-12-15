@@ -10,5 +10,7 @@
     lazy = false, -- neo-tree will lazily load itself
     config = function()
       vim.keymap.set("n", "<leader>e", ":Neotree filesystem reveal right toggle<CR>", { desc = "File tree" })
+      vim.keymap.set("n", "<C-n>", ":Neotree filesystem reveal left<CR>", {})
+      vim.keymap.set("n", "<leader>bf", ":Neotree buffers reveal float<CR>", {})
     end
   }
